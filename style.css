@@ -1,0 +1,74 @@
+:root {
+  --preto: #000;
+  --carvao: #141210;
+  --ouro: #c9a24b;
+  --marfim: #f1ead9;
+  --cinza: #a8a195;
+  --titulo: "Bodoni Moda", Georgia, serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+body { background: var(--preto); color: var(--marfim); font: 16px/1.6 system-ui, sans-serif; }
+a { color: var(--ouro); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--marfim); outline-offset: 3px; }
+h1, h2, h3, .logo { font-family: var(--titulo); line-height: 1.15; }
+
+.topo {
+  position: sticky; top: 0; z-index: 5;
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+  padding: 14px 20px; background: var(--preto); border-bottom: 1px solid #3a3020;
+}
+.logo { color: var(--ouro); font-size: 1.25rem; font-weight: 800; text-decoration: none; }
+nav { display: flex; gap: 24px; }
+nav a { color: var(--marfim); text-decoration: none; }
+#menu-btn { display: none; background: none; border: 1px solid var(--ouro); color: var(--ouro); padding: 6px 14px; font: inherit; }
+
+.hero {
+  min-height: 80vh; display: flex; flex-direction: column; justify-content: center; align-items: flex-start;
+  background: radial-gradient(circle at 85% 20%, #2b2211, transparent 55%);
+}
+h1 { font-size: clamp(2.7rem, 11vw, 6rem); font-weight: 800; }
+.hero p { max-width: 34ch; margin: 20px 0 32px; color: var(--cinza); font-size: 1.1rem; }
+.faixa { height: 14px; background: repeating-linear-gradient(-45deg, var(--ouro) 0 14px, var(--preto) 14px 28px, var(--marfim) 28px 34px, var(--preto) 34px 48px); }
+
+section, footer { padding: 64px max(20px, calc((100% - 900px) / 2)); }
+h2 { color: var(--ouro); font-size: 2rem; margin-bottom: 28px; }
+.botao { display: inline-block; background: var(--ouro); color: var(--preto); padding: 15px 26px; font-weight: 700; text-decoration: none; }
+
+.lista { list-style: none; }
+.lista li { display: grid; grid-template-columns: 1fr auto; gap: 4px 16px; padding: 18px 0; border-bottom: 1px solid #3a3020; }
+.lista p { color: var(--cinza); font-size: .9rem; }
+.lista strong { color: var(--ouro); font: 500 1.4rem var(--titulo); }
+.lista a { grid-column: 1 / -1; justify-self: start; padding: 6px 0; }
+
+.galeria { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+figure {
+  position: relative; aspect-ratio: 3 / 4; overflow: hidden; border: 1px solid #5a4a28;
+  background: linear-gradient(160deg, #2b2417, var(--carvao) 60%, var(--preto));
+}
+figure img { width: 100%; height: 100%; object-fit: cover; }
+figcaption { position: absolute; inset: auto 0 0; padding: 10px; background: #000b; font-family: var(--titulo); }
+
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 16px 8px; border-bottom: 1px solid #3a3020; text-align: left; font-weight: 400; }
+td { text-align: right; }
+tr.hoje { color: var(--ouro); background: var(--carvao); }
+
+footer { background: var(--carvao); border-top: 2px solid var(--ouro); text-align: center; padding-bottom: 100px; }
+address { font-style: normal; color: var(--cinza); margin: 12px 0 24px; }
+footer small { display: block; margin-top: 24px; color: var(--cinza); }
+.flutuante {
+  position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); z-index: 6;
+  background: #1f8f4e; color: #fff; padding: 12px 18px; border-radius: 40px; text-decoration: none; font-weight: 700;
+}
+
+@media (min-width: 800px) {
+  .galeria { grid-template-columns: repeat(4, 1fr); }
+}
+@media (max-width: 640px) {
+  .js #menu-btn { display: block; }
+  nav { width: 100%; flex-wrap: wrap; }
+  .js nav { display: none; flex-direction: column; gap: 14px; padding-top: 16px; }
+  .js nav.aberto { display: flex; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

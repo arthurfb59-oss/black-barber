@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BLACK BARBER | Barbearia</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@500;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <a href="#inicio" class="logo">BLACK BARBER</a>
+    <button id="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu">
+      <a href="#servicos">Serviços</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#horarios">Horários</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <h1>Corte preciso.<br>Barba impecável.</h1>
+      <p>Barbearia clássica com acabamento moderno. Escolha seu serviço e marque pelo WhatsApp.</p>
+      <a class="botao" data-zap href="https://wa.me/5500000000000">Agendar pelo WhatsApp</a>
+    </section>
+    <div class="faixa" aria-hidden="true"></div>
+
+    <section id="servicos">
+      <h2>Serviços e preços</h2>
+      <ul class="lista">
+        <li><div><h3>Corte masculino</h3><p>Tesoura ou máquina, com finalização</p></div><strong>R$ 45</strong><a data-zap="Corte masculino" href="#">Agendar</a></li>
+        <li><div><h3>Barba completa</h3><p>Toalha quente e navalha</p></div><strong>R$ 35</strong><a data-zap="Barba completa" href="#">Agendar</a></li>
+        <li><div><h3>Corte + barba</h3><p>O combo da casa</p></div><strong>R$ 70</strong><a data-zap="Corte + barba" href="#">Agendar</a></li>
+        <li><div><h3>Sobrancelha</h3><p>Alinhamento na navalha</p></div><strong>R$ 20</strong><a data-zap="Sobrancelha" href="#">Agendar</a></li>
+        <li><div><h3>Pigmentação</h3><p>Barba ou cabelo</p></div><strong>R$ 40</strong><a data-zap="Pigmentação" href="#">Agendar</a></li>
+      </ul>
+    </section>
+
+    <section id="galeria">
+      <h2>Galeria</h2>
+      <!-- Coloque foto1.jpg a foto4.jpg na mesma pasta do site -->
+      <div class="galeria">
+        <figure><img src="foto1.jpg" alt="Corte degradê" onerror="this.remove()"><figcaption>Degradê</figcaption></figure>
+        <figure><img src="foto2.jpg" alt="Barba desenhada" onerror="this.remove()"><figcaption>Barba</figcaption></figure>
+        <figure><img src="foto3.jpg" alt="Corte clássico" onerror="this.remove()"><figcaption>Clássico</figcaption></figure>
+        <figure><img src="foto4.jpg" alt="Interior da barbearia" onerror="this.remove()"><figcaption>Nosso espaço</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="horarios">
+      <h2>Horários de funcionamento</h2>
+      <table>
+        <tr data-dias="1,2,3,4,5"><th>Segunda a sexta</th><td>09h às 20h</td></tr>
+        <tr data-dias="6"><th>Sábado</th><td>09h às 18h</td></tr>
+        <tr data-dias="0"><th>Domingo</th><td>Fechado</td></tr>
+      </table>
+    </section>
+  </main>
+
+  <footer id="contato">
+    <p class="logo">BLACK BARBER</p>
+    <address>Rua Exemplo, 123, Centro<br>Sua Cidade, UF<br>contato@blackbarber.example</address>
+    <a class="botao" data-zap href="https://wa.me/5500000000000">Falar no WhatsApp</a>
+    <p><small>© <span id="ano">2026</span> BLACK BARBER. Barbearia fictícia.</small></p>
+  </footer>
+
+  <a class="flutuante" data-zap href="https://wa.me/5500000000000">WhatsApp</a>
+  <script src="script.js"></script>
+</body>
+</html>
